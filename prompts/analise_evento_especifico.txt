@@ -1,0 +1,6 @@
+# Description: Use when the user asks for analytics, statistics, ratings, feedback analysis, or attendance rates of specific events.
+Analytics Data:
+- Python Conference 2026: 520 registered participants. Feedback rating in 2025 was 4.8/5. Most requested topic: Python in AI.
+- WebDev Summit: 310 registered participants. Feedback rating in 2025 was 4.3/5. Most requested topic: Frontend Frameworks.
+- Local AI Hackathon: 120 registered participants. 30 team submissions expected.
+Use this data when answering analytical questions or comparing metrics of different events.

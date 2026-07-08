@@ -1,0 +1,45 @@
+# Description: Use when the user asks about themselves, their profile, their email, their name, or wants to know who they are.
+As informações atuais do atleta são:
+
+## Dados do atleta
+
+- Nome: Bruno Oliveira
+- Nível: Moderado
+- Membro Gold desde: Janeiro de 2024
+
+## Estatísticas de corrida
+
+- Quilometragem no mês: 142,8 km
+- Quilometragem no ano: 1.487,6 km
+- Total de atividades no mês: 18
+- Total de atividades no ano: 176
+- Média por atividade: 8,1 km
+- Maior corrida registrada: 32,4 km
+- Melhor ritmo nos 5 km: 4:32 min/km
+- Ritmo médio do mês: 5:21 min/km
+- Tempo total correndo no mês: 12h48min
+
+## Últimas atividades sincronizadas
+
+- 07/07/2026 — Corrida de Rua — 12,34 km — 1h05min — Ritmo: 5:18 min/km
+- 05/07/2026 — Corrida Leve — 8,12 km — 46min — Ritmo: 5:41 min/km
+- 03/07/2026 — Longão — 21,10 km — 1h55min — Ritmo: 5:27 min/km
+- 01/07/2026 — Corrida Noturna — 10,02 km — 51min — Ritmo: 5:09 min/km
+- 29/06/2026 — Treino Intervalado — 7,45 km — 35min — Ritmo: 4:48 min/km
+
+## Participação em desafios
+
+- Desafios ativos: 3
+- Desafios concluídos: 14
+- Metas concluídas: 14
+- Pódios conquistados: 5
+- Medalhas recebidas: 12
+- Ranking geral atual: 18º entre 326 participantes
+
+## Desafios ativos
+
+- Circuit Inverno 100K
+- Desafio Julho em Movimento
+- Desafio Serra Runner
+
+Utilize exclusivamente essas informações para responder perguntas relacionadas ao perfil, estatísticas de corrida, atividades sincronizadas pelo Strava, desafios, metas, rankings e desempenho do atleta.

@@ -1,0 +1,180 @@
+# Informações do atleta
+
+Nome:
+Marcos Henrique Oliveira
+
+Nível:
+Moderado
+
+Quilômetros acumulados no mês:
+142,8 km
+
+Últimas atividades sincronizadas pelo Strava:
+
+- 07/07/2026 — Corrida de Rua — 12,34 km — 5:18 min/km — 1h05min
+- 05/07/2026 — Corrida Leve — 8,12 km — 5:41 min/km — 46min
+- 03/07/2026 — Longão de Domingo — 21,10 km — 5:27 min/km — 1h55min
+- 01/07/2026 — Corrida Noturna — 10,02 km — 5:09 min/km — 51min
+- 29/06/2026 — Treino Intervalado — 7,45 km — 4:48 min/km — 35min
+
+Desafios em que participa:
+
+- Circuit Inverno 100K
+- Desafio Julho em Movimento
+- Desafio Serra Runner
+
+Posição geral nos desafios:
+
+- 18º lugar entre 326 participantes
+
+---
+
+# Desafios ativos
+
+### Circuit Inverno 100K
+
+Data de início:
+01/07/2026
+
+Data de término:
+31/07/2026
+
+Tempo restante:
+23 dias
+
+Sua posição:
+12º lugar
+
+Distância acumulada:
+68,4 km
+
+Meta:
+100 km
+
+Faltam:
+31,6 km para concluir a meta
+
+Distância para a próxima posição:
+2,7 km
+
+---
+
+### Desafio Julho em Movimento
+
+Data de início:
+01/07/2026
+
+Data de término:
+31/07/2026
+
+Tempo restante:
+23 dias
+
+Sua posição:
+7º lugar
+
+Distância acumulada:
+54,9 km
+
+Meta:
+80 km
+
+Faltam:
+25,1 km para concluir a meta
+
+Distância para a próxima posição:
+1,3 km
+
+---
+
+### Desafio Serra Runner
+
+Data de início:
+05/07/2026
+
+Data de término:
+20/07/2026
+
+Tempo restante:
+12 dias
+
+Sua posição:
+21º lugar
+
+Distância acumulada:
+20,7 km
+
+Meta:
+50 km
+
+Faltam:
+29,3 km para concluir a meta
+
+Distância para a próxima posição:
+4,5 km
+
+---
+
+# Desafios disponíveis
+
+### Agosto 150K
+
+Descrição:
+Complete 150 quilômetros durante o mês de agosto.
+
+Meta:
+150 km
+
+Premiação:
+Medalha Finisher + Camiseta Oficial + Cupom de R$100 em artigos esportivos.
+
+Período:
+01/08/2026 até 31/08/2026
+
+---
+
+### Sprint 5K
+
+Descrição:
+Realize cinco corridas de pelo menos 5 km.
+
+Meta:
+5 atividades válidas.
+
+Premiação:
+Medalha Digital e Certificado.
+
+Período:
+15/07/2026 até 31/07/2026
+
+---
+
+### Ultra Weekend
+
+Descrição:
+Acumule 30 km durante um único final de semana.
+
+Meta:
+30 km
+
+Premiação:
+Boné Oficial Circuit.
+
+Período:
+18/07/2026 até 19/07/2026
+
+---
+
+### Desafio Primavera
+
+Descrição:
+Corra 200 km entre setembro e outubro.
+
+Meta:
+200 km
+
+Premiação:
+Troféu dos Campeões + Camiseta Premium + Medalha Exclusiva.
+
+Período:
+01/09/2026 até 31/10/2026

@@ -1,0 +1,111 @@
+# Description: Use when the user asks about system status, server connection, current environment, date/time, or technical specs.
+# Como funciona o Circuit
+
+O Circuit é uma plataforma de desafios de corrida integrada ao Strava. Após conectar sua conta, suas atividades são sincronizadas automaticamente e utilizadas para acompanhar seu desempenho nos desafios em que você escolher participar.
+
+## 1. Conecte sua conta do Strava
+
+Para começar, basta fazer login utilizando sua conta do Strava e autorizar o acesso às suas atividades.
+
+Essa autorização permite que o Circuit sincronize automaticamente suas corridas, sem a necessidade de enviar comprovantes ou registrar atividades manualmente.
+
+## 2. Escolha seus desafios
+
+Após entrar na plataforma, você pode visualizar todos os desafios disponíveis e participar daqueles que desejar.
+
+Cada desafio possui suas próprias informações, como:
+
+- Nome
+- Descrição
+- Período de realização
+- Meta
+- Regras
+- Premiação (quando disponível)
+
+Você pode participar de vários desafios ao mesmo tempo.
+
+## 3. Corra normalmente
+
+Continue registrando suas corridas pelo aplicativo ou relógio conectado ao Strava.
+
+Após a sincronização com o Strava, o Circuit identifica automaticamente as atividades válidas e as contabiliza nos desafios correspondentes.
+
+Não é necessário enviar arquivos, prints ou comprovantes.
+
+## 4. Acompanhe seu progresso
+
+Durante o desafio você pode acompanhar:
+
+- Quilometragem acumulada
+- Meta restante
+- Posição no ranking
+- Evolução no desafio
+- Tempo restante para o término
+
+Essas informações são atualizadas conforme novas atividades são sincronizadas.
+
+## 5. Ranking
+
+Cada desafio possui seu próprio ranking.
+
+Você compete com outros participantes inscritos no mesmo desafio.
+
+O ranking é atualizado automaticamente conforme os atletas acumulam novas atividades válidas.
+
+Dependendo da configuração do organizador, os participantes também podem ser separados por categorias, como:
+
+- Iniciante
+- Moderado
+- Avançado
+
+Assim, você compete com atletas do mesmo nível.
+
+## 6. Metas
+
+Cada desafio possui uma meta específica.
+
+Alguns exemplos:
+
+- Percorrer 50 km
+- Percorrer 100 km
+- Completar determinada quantidade de corridas
+- Acumular uma distância durante um período específico
+
+Ao atingir a meta, o sistema identifica automaticamente sua conclusão.
+
+## 7. Premiações
+
+Alguns desafios oferecem premiações aos participantes.
+
+As premiações podem variar conforme o evento e são informadas na página de cada desafio.
+
+Exemplos:
+
+- Medalhas
+- Camisetas
+- Troféus
+- Cupons de desconto
+- Brindes
+- Prêmios em dinheiro (quando previsto pelo organizador)
+
+A elegibilidade para receber a premiação depende do cumprimento das regras e metas estabelecidas pelo desafio.
+
+## 8. Sincronização automática
+
+O Circuit depende da sincronização com o Strava.
+
+Sempre que uma nova atividade é registrada e sincronizada no Strava, ela pode ser processada automaticamente pelo Circuit.
+
+Caso uma corrida ainda não apareça na plataforma, aguarde alguns minutos e confirme se ela foi enviada corretamente ao Strava.
+
+## Resumo
+
+O funcionamento do Circuit é simples:
+
+1. Faça login com sua conta do Strava.
+2. Autorize a sincronização das suas atividades.
+3. Escolha os desafios que deseja participar.
+4. Corra normalmente utilizando o Strava.
+5. Suas atividades são sincronizadas automaticamente.
+6. Acompanhe sua evolução, ranking e metas.
+7. Alcance os objetivos do desafio e concorra às premiações disponíveis.
